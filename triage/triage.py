@@ -47,7 +47,8 @@ class Triage:
 
 def reply_for(candidate: Candidate) -> str:
     bug = candidate.bug
-    text = f"Thanks for reporting this. It's a known issue our team is working on: {bug.title.lower()}."
+    title = bug.title[0].lower() + bug.title[1:]
+    text = f"Thanks for reporting this. It's a known issue our team is working on: {title}."
     if bug.workaround:
         text += f" Until the fix ships, this should help: {bug.workaround}"
     return text
@@ -86,6 +87,6 @@ class Triager:
             area=area,
             priority=guess_priority(text, is_known_bug=decision == DUPLICATE),
             candidates=cands,
-            reply_draft=reply_for(matched) if matched and decision == DUPLICATE else "",
+            reply_draft=reply_for(matched) if matched and decision in (DUPLICATE, REVIEW) else "",
             reason=reason,
         )
