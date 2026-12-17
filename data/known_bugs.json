@@ -1,0 +1,162 @@
+[
+  {
+    "id": "BUG-101",
+    "area": "sync",
+    "title": "Notes with large images stop syncing on Windows",
+    "description": "On Windows desktop 4.3, a note with an embedded image over 20 MB gets stuck in 'Syncing...' forever and later edits to that note never reach other devices.",
+    "workaround": "Compress the image below 20 MB or attach it as a file instead of embedding it.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-102",
+    "area": "sync",
+    "title": "iOS app shows 'Sync paused' after background refresh",
+    "description": "On iOS 18, after the app has been in the background for a while it shows a 'Sync paused' banner and stops syncing until it is force-closed.",
+    "workaround": "Force-close the app and open it again.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-103",
+    "area": "editor",
+    "title": "Pasting from Google Docs loses bullet lists",
+    "description": "Text pasted from Google Docs keeps bold and italics but bulleted and numbered lists become plain paragraphs.",
+    "workaround": "Paste with Ctrl+Shift+V and re-apply the list, or paste from a .docx file.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-104",
+    "area": "editor",
+    "title": "Checkbox state resets after undo",
+    "description": "Ticking a checklist item and then pressing undo on any other change unticks the checkbox again.",
+    "workaround": "Avoid undo right after ticking checkboxes; tick them again if needed.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-105",
+    "area": "search",
+    "title": "Search ignores accented characters",
+    "description": "Searching for 'cafe' does not find notes containing 'café', and searching 'résumé' misses 'resume'.",
+    "workaround": "Search for both spellings.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-106",
+    "area": "search",
+    "title": "New notes missing from search results",
+    "description": "Notes created or edited in the last few minutes do not appear in search because the index updates with a delay of up to 5 minutes.",
+    "workaround": "Wait a few minutes or open the notebook directly.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-107",
+    "area": "billing",
+    "title": "Renewal email shows monthly price for annual plan",
+    "description": "The reminder email before an annual Plus renewal states $6 per month instead of the $60 yearly amount that is actually charged.",
+    "workaround": "The charge is correct; the email text is wrong.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-108",
+    "area": "billing",
+    "title": "Amex cards declined at checkout with 3-D Secure",
+    "description": "Valid American Express cards that require 3-D Secure verification fail with 'Your card was declined' at checkout.",
+    "workaround": "Use another card or PayPal until the fix ships.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-109",
+    "area": "auth",
+    "title": "Google sign-in loops in Safari",
+    "description": "In Safari with 'Prevent cross-site tracking' enabled, signing in with Google returns to the login page again and again.",
+    "workaround": "Temporarily allow cross-site tracking or sign in with email and password.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-110",
+    "area": "auth",
+    "title": "2FA codes rejected when phone clock drifts",
+    "description": "Two-factor codes from authenticator apps are rejected as invalid if the phone's clock is more than 30 seconds off.",
+    "workaround": "Turn on automatic date and time on the phone.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-111",
+    "area": "sharing",
+    "title": "Shared link shows blank page for notes with embedded PDF",
+    "description": "Opening a public share link to a note that contains an embedded PDF shows an empty white page.",
+    "workaround": "Attach the PDF as a file instead of embedding it.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-112",
+    "area": "sharing",
+    "title": "Guests don't get comment notifications",
+    "description": "Guests invited to a shared note by email never receive email notifications when someone replies to their comment.",
+    "workaround": "Mention the guest by name to trigger the email.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-113",
+    "area": "export",
+    "title": "PDF export cuts off wide tables",
+    "description": "When exporting to PDF, tables wider than the page are cut at the right edge instead of being scaled or wrapped.",
+    "workaround": "Export in landscape orientation.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-114",
+    "area": "export",
+    "title": "Markdown export drops attachments for non-Latin titles",
+    "description": "Markdown export omits the attachments folder for notes whose titles use Cyrillic, Greek or CJK characters.",
+    "workaround": "Rename the note with Latin characters before exporting.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-115",
+    "area": "api",
+    "title": "API returns 500 for very long note titles",
+    "description": "Creating or updating a note through the API with a title longer than 255 characters returns HTTP 500 instead of a validation error.",
+    "workaround": "Keep titles under 255 characters.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-116",
+    "area": "api",
+    "title": "Pagination cursor skips notes during updates",
+    "description": "Listing notes with the cursor-based API skips some items if notes are modified while the client is paging through results.",
+    "workaround": "Sort by created date instead of updated date when paging.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-117",
+    "area": "desktop",
+    "title": "macOS app crashes on launch after 4.3.1 update on Intel Macs",
+    "description": "After updating to 4.3.1, the desktop app on Intel-based Macs quits immediately on launch with no error.",
+    "workaround": "Install 4.3.0 from the downloads page until 4.3.2 is out.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-118",
+    "area": "mobile",
+    "title": "Keyboard covers text on Samsung Android phones",
+    "description": "On Samsung Galaxy phones, the on-screen keyboard hides the line being typed and the editor does not scroll up.",
+    "workaround": "Switch to Gboard or turn on 'Adjust screen for keyboard' in settings.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-119",
+    "area": "notifications",
+    "title": "Reminders fire one hour late after daylight saving change",
+    "description": "After the clocks change for daylight saving time, reminders that were already set fire one hour late.",
+    "workaround": "Edit and re-save the reminder.",
+    "status": "open"
+  },
+  {
+    "id": "BUG-120",
+    "area": "team",
+    "title": "Removed members still appear in @mention suggestions",
+    "description": "After an admin removes someone from a Team workspace, that person still shows up when typing @ to mention someone.",
+    "workaround": "Ignore the suggestion; removed members cannot see the note.",
+    "status": "open"
+  }
+]

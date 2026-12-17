@@ -1,0 +1,42 @@
+{"id": "T-001", "text": "My note with a big photo is stuck on syncing forever on my windows pc", "duplicate_of": "BUG-101", "area": "sync"}
+{"id": "T-002", "text": "windows app: one note never syncs to my phone. it has a 25mb screenshot in it", "duplicate_of": "BUG-101", "area": "sync"}
+{"id": "T-003", "text": "iphone says sync paused at the top and nothing updates until I kill the app", "duplicate_of": "BUG-102", "area": "sync"}
+{"id": "T-004", "text": "After updating to iOS 18 the app keeps pausing sync when I come back to it", "duplicate_of": "BUG-102", "area": "sync"}
+{"id": "T-005", "text": "when i copy text from google docs the bullet points disappear", "duplicate_of": "BUG-103", "area": "editor"}
+{"id": "T-006", "text": "Numbered lists from a Google Doc turn into normal text when pasted", "duplicate_of": "BUG-103", "area": "editor"}
+{"id": "T-007", "text": "I check off a todo, undo a typo and the todo gets unchecked again??", "duplicate_of": "BUG-104", "area": "editor"}
+{"id": "T-008", "text": "search can't find my note about the café on main street if I type cafe", "duplicate_of": "BUG-105", "area": "search"}
+{"id": "T-009", "text": "Searching for resume does not show my résumé note", "duplicate_of": "BUG-105", "area": "search"}
+{"id": "T-010", "text": "I just wrote a note and search doesn't find it, but it's right there in the notebook", "duplicate_of": "BUG-106", "area": "search"}
+{"id": "T-011", "text": "Your renewal reminder says $6/month but I'm on the yearly plan. Which is it?", "duplicate_of": "BUG-107", "area": "billing"}
+{"id": "T-012", "text": "renewal email has the wrong price for my annual subscription", "duplicate_of": "BUG-107", "area": "billing"}
+{"id": "T-013", "text": "My Amex keeps getting declined when I try to upgrade, other sites accept it fine", "duplicate_of": "BUG-108", "area": "billing"}
+{"id": "T-014", "text": "card declined at checkout, it's an american express with the bank verification popup", "duplicate_of": "BUG-108", "area": "billing"}
+{"id": "T-015", "text": "Can't log in with Google on my Mac in Safari, it just sends me back to the login screen", "duplicate_of": "BUG-109", "area": "auth"}
+{"id": "T-016", "text": "google login loop on safari", "duplicate_of": "BUG-109", "area": "auth"}
+{"id": "T-017", "text": "The 6-digit code from my authenticator app is always invalid", "duplicate_of": "BUG-110", "area": "auth"}
+{"id": "T-018", "text": "two factor code not accepted, I typed it correctly 5 times", "duplicate_of": "BUG-110", "area": "auth"}
+{"id": "T-019", "text": "I sent a share link to my client and they see a blank white page. The note has a PDF in it.", "duplicate_of": "BUG-111", "area": "sharing"}
+{"id": "T-020", "text": "People I invited as guests don't get emails when I reply to their comments", "duplicate_of": "BUG-112", "area": "sharing"}
+{"id": "T-021", "text": "Exported PDF has my table cut off on the right side", "duplicate_of": "BUG-113", "area": "export"}
+{"id": "T-022", "text": "Markdown export has no attachments for notes with Russian titles", "duplicate_of": "BUG-114", "area": "export"}
+{"id": "T-023", "text": "POST /notes gives 500 internal server error when the title is really long", "duplicate_of": "BUG-115", "area": "api"}
+{"id": "T-024", "text": "when paging through notes with the cursor some notes are missing from the results while a sync job is editing them", "duplicate_of": "BUG-116", "area": "api"}
+{"id": "T-025", "text": "The mac app closes immediately after I updated it this morning. Older intel macbook", "duplicate_of": "BUG-117", "area": "desktop"}
+{"id": "T-026", "text": "App crashes at startup since 4.3.1 on my iMac", "duplicate_of": "BUG-117", "area": "desktop"}
+{"id": "T-027", "text": "On my Galaxy S23 the keyboard hides what I'm typing", "duplicate_of": "BUG-118", "area": "mobile"}
+{"id": "T-028", "text": "Since the time change all my reminders come an hour late", "duplicate_of": "BUG-119", "area": "notifications"}
+{"id": "T-029", "text": "We removed a contractor from our team but their name still pops up when I type @", "duplicate_of": "BUG-120", "area": "team"}
+{"id": "T-030", "text": "new notes don't show up in search results for a few minutes", "duplicate_of": "BUG-106", "area": "search"}
+{"id": "T-031", "text": "PDF export is missing all the images from my note", "duplicate_of": null, "area": "export"}
+{"id": "T-032", "text": "Search doesn't look inside PDF attachments, can you add that?", "duplicate_of": null, "area": "search"}
+{"id": "T-033", "text": "Sign in with Apple doesn't work on Android, it just shows an error", "duplicate_of": null, "area": "auth"}
+{"id": "T-034", "text": "Dark mode makes code blocks unreadable, grey text on grey background", "duplicate_of": null, "area": "editor"}
+{"id": "T-035", "text": "How do I change the email address on my account?", "duplicate_of": null, "area": "account"}
+{"id": "T-036", "text": "Is there a Linux version of the desktop app?", "duplicate_of": null, "area": "desktop"}
+{"id": "T-037", "text": "Importing my Evernote .enex file fails at 80% with no error", "duplicate_of": null, "area": "import"}
+{"id": "T-038", "text": "My invoice doesn't show our company VAT number", "duplicate_of": null, "area": "billing"}
+{"id": "T-039", "text": "Tags disappear on my phone after I rename them on the laptop", "duplicate_of": null, "area": "sync"}
+{"id": "T-040", "text": "Font size is tiny on iPad and the zoom setting does nothing", "duplicate_of": null, "area": "mobile"}
+{"id": "T-041", "text": "Share link with password: the password page doesn't accept a correct password", "duplicate_of": null, "area": "sharing"}
+{"id": "T-042", "text": "I get every reminder twice on my Apple Watch", "duplicate_of": null, "area": "notifications"}
